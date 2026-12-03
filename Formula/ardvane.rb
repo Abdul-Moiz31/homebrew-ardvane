@@ -1,8 +1,8 @@
 class Ardvane < Formula
   desc "Protects developers from malware that spreads through code"
   homepage "https://github.com/Abdul-Moiz31/ardvane"
-  url "https://github.com/Abdul-Moiz31/ardvane/releases/download/v0.15.0/ardvane-0.15.0.tar.gz"
-  sha256 "4ebae703a9dd2c4f7b49f9a7ceede6b6515b76925278547d004d6a8184978ba7"
+  url "https://github.com/Abdul-Moiz31/ardvane/releases/download/v0.15.1/ardvane-0.15.1.tar.gz"
+  sha256 "31455af4bb5755eaf5458daea018f7a7b758e331243a90648c5a2a6e571409de"
   license "MIT"
 
   depends_on "python@3.14"
